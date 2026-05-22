@@ -1,0 +1,1 @@
+# Laula-faokana_tugas-2-rumus-slovin
